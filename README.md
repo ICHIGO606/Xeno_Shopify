@@ -133,7 +133,7 @@ After database initialization, use these credentials to log in:
 2. Create a new app in your partner dashboard
 3. Configure the app with these settings:
    - **App URL**: http://localhost:3000
-   - **Allowed redirection URL(s)**: http://localhost:5000/api/auth/shopify/callback
+   - **Allowed redirection URL(s)**: http://localhost:8080/api/auth/shopify/callback
    - **Required scopes**: read_customers, read_products, read_orders, read_checkouts
 
 ### 2. Connect Your Store
@@ -235,8 +235,8 @@ The backend includes several utility scripts:
    - Verify token expiration settings
 
 4. **CORS Errors**
-   - Ensure backend is running on port 5000
-   - Frontend should connect to http://localhost:5000
+   - Ensure backend is running on port 8080
+   - Frontend should connect to http://localhost:8080
 
 ### Debug Mode
 
